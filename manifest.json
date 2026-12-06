@@ -1,0 +1,63 @@
+{
+  "name": "123av",
+  "author": "1427663962",
+  "title": "123AV",
+  "description": "123AV下载",
+  "icon": "icon.png",
+  "version": "1.0.0",
+  "homepage": "https://github.com/1427663962/gopeed-extension-123av",
+  "repository": {
+    "url": "https://github.com/1427663962/gopeed-extension-123av"
+  },
+  "scripts": [
+    {
+      "event": "onResolve",
+      "match": {
+        "urls": [
+          "*://*.123av.com/cn/*"
+
+        ]
+      },
+      "entry": "dist/index.js"
+    },
+    {
+      "event": "onStart",
+      "match": {
+        "labels": [
+          "1427663962@123av"
+        ]
+      },
+      "entry": "dist/index.js"
+    },
+    {
+      "event": "onError",
+      "match": {
+        "labels": [
+          "1427663962@123av"
+        ]
+      },
+      "entry": "dist/index.js"
+    }
+  ],
+  "settings": [
+    {
+      "name": "quality",
+      "title": "画质",
+      "type": "number",
+      "value": 80,
+      "options": [
+        {
+          "label": "高清",
+          "value": 127
+        }     
+       
+      ]
+    },
+    {
+      "name": "cookie",
+      "title": "网站 Cookie",
+      "description": "Cookie 可以通过浏览器开发者工具获取",
+      "type": "string"
+    }
+  ]
+}
